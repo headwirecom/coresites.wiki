@@ -1,4 +1,4 @@
-Coresites components were built using the AEM style system to uickly create great looking functional landing pages by composing your content inside resize-able, nestable, layout containers and full width blocks. No technical knowledge required!
+Coresites components were built using the AEM style system to quickly create great looking functional landing pages by composing your content inside resize-able, nestable, layout containers and full width blocks. No technical knowledge required!
 
 Coresites Block
 ===============
