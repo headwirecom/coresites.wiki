@@ -4,6 +4,7 @@ Coresites Block
 ===============
 A full width component embedding a 12 column grid for quickly realizing stacking block style layouts.
 ### Dialog Options
+- Id - *Add a custom ID to the wrapping element, useful for in page navigation*
 - Background Type - *Control the background of your block (Image, Video, Gradient, Color, Transparent)*
 - Full Width  - *Quickly switch content between full width and restricted width*
 - Top Padding/Bottom Padding
