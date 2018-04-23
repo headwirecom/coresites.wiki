@@ -131,3 +131,79 @@ A component for showing/hiding information in multiple tabs with rich text conte
 ### Dialog Options
 - Title
 - Text
+
+Navigation
+===============
+### Dialog Options
+- Navigation Root
+- Exclude Navigation Root
+- Collect All Child Pages
+  - Navigation Depth Structure
+
+Form Container
+===============
+A container for containing form elements that can submit data to the server
+### Dialog Options
+- Action Type - *Choose the action you want the form submission to produce*
+  - Mail
+    - Subject
+    - From
+    - To
+    - CC
+  - Store Content
+    - Content Path - *The location to store the nodes submitted by the form*
+  - Submit Order
+  - Update Order
+- Thank You Page - *Choose a page to redirect to after form submission*
+
+### Style Options
+- Theme
+- Padding
+- Rounded Corners
+
+
+Form Hidden
+===============
+Set hidden name/value on the form
+### Dialog Options
+- Name
+- Value
+- Identifier
+
+Form Options
+===============
+### Dialog Options
+- Type - *Choose an options type, Checkboxes, Radio buttons, Drop-down, Multi-select drop-down
+- Title
+- Name
+- Source
+- Option Entries
+- Help Message
+
+Form Button
+===============
+### Dialog Options
+- Type - *Choose a regular button or a submit button*
+- Title
+- Name
+- Value
+### Style Options
+- Color - *Control text color with your theme colors, set theme colors in page properties* 
+- Corner Style - *Choose a soft or rounded button, defaults to 90 degree corners*
+- Border
+
+Form Text
+===============
+A form text input field
+### Dialog Options
+- Constraint - *Choose the type data that will be put into the text field*
+- Text Lines
+- Label
+- Hide Label
+- Element Name - *The name of the field which is submitted with the form data*
+- Value
+- Help Message
+- Display help message as placeholder
+- Constraint Message
+- Required
+- Make read only
