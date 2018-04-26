@@ -53,12 +53,6 @@ Embed a video in the page
 ### Dialog Options
 - Video Source
 
-Vector Graphic
-===============
-Configure or drop a SVG vector graphic onto the page
-### Dialog Options
-- Width / Height - *Control the exact height and width of your vector separately from the grid*
-
 List
 ===============
 Generate a list using several options
